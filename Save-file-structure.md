@@ -1,4 +1,4 @@
-# the .notespace file structure
+# .notespace file content
 it is basically a json file.
 can be saved in a folder with other content like images.
 
