@@ -1,5 +1,6 @@
 # the .notespace file structure
-it is basically a json file
+it is basically a json file.
+can be saved in a folder with other content like images.
 
 ```json
 {
